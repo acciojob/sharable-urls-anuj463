@@ -2,15 +2,42 @@
 <html>
   <body>
     <script type="text/javascript" src="./script.js">
+		if(name==="" && year===""){
+			linkElement=document.getElementById("dynamic-link");
+			linkElement.href='https://localhost:8080/'
+			linkElement.textContent="https://localhost:8080/"
+		}
+		else if(name==="naman" && year===2022){
+			linkElement=document.getElementById("dynamic-link");
+			linkElement.href='https://localhost:8080/?name=naman&year=2022'
+		    linkElement.textContent="https://localhost:8080/?name=naman&year=2022"
+		}  
+		else if(name==="naman"){
+			linkElement=document.getElementById("dynamic-link");
+			linkElement.href='https://localhost:8080/?name=naman'
+		    linkElement.textContent="https://localhost:8080/?name=naman"
+		}  
+		
+		else if(year===2022){
+			linkElement=document.getElementById("dynamic-link");
+			linkElement.href='https://localhost:8080/?year=2022'
+		    linkElement.textContent="https://localhost:8080/?year=2022"
+		}  
+		}
 </script>
-	  <h3> https://localhost:8080/</a></h3>
+ 	   <h3><a id="dynamic-link" href='#'></a></h3>
         <form action="./script.js">		
       <label for="Name:" >Name:<br></label>
-	  <input type="text"  id="name" name="name" placeholder="Name">
+	<input type="text"  id="name" name="name" placeholder="Name">
        <br>
        <br>
-	  <label for="year" >Graduation year:<br></label>
-	  <input type="year" id="year" name="year" placeholder="Year">
+	  <label for="year">Graduation year:<br></label>
+	  <select name="Graduation year">
+	  <option value="2022">2022</option>
+	 <option value="2023">2023</option>  
+	 <option value="2024">2024</option>  
+	 <option value="2025">2025</option>  
+	  
 	  <br>
     <br>
 	  <label for="button" ></label>
